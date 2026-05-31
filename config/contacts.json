@@ -1,0 +1,146 @@
+{
+  "A1": {
+    "outletName": "一号排污口",
+    "manager": {
+      "name": "张伟",
+      "phone": "13800000001",
+      "email": "zhangwei@chemical-park.com",
+      "wechat": "zw_chemical"
+    },
+    "backupManager": {
+      "name": "李芳",
+      "phone": "13800000002",
+      "email": "lifang@chemical-park.com"
+    },
+    "emergencyPlan": {
+      "level1": "立即关闭该排污口阀门，启动备用污水处理设备",
+      "level2": "通知园区环保应急小组到场处理",
+      "level3": "向当地环保部门报备，启动园区应急预案",
+      "contactSequence": [
+        { "name": "张伟", "phone": "13800000001", "delay": 0 },
+        { "name": "李芳", "phone": "13800000002", "delay": 300 },
+        { "name": "应急小组", "phone": "13900000000", "delay": 600 }
+      ]
+    }
+  },
+  "A2": {
+    "outletName": "二号排污口",
+    "manager": {
+      "name": "王强",
+      "phone": "13800000003",
+      "email": "wangqiang@chemical-park.com",
+      "wechat": "wq_chemical"
+    },
+    "backupManager": {
+      "name": "赵敏",
+      "phone": "13800000004",
+      "email": "zhaomin@chemical-park.com"
+    },
+    "emergencyPlan": {
+      "level1": "立即检查重金属处理装置运行状态",
+      "level2": "增大活性炭投加量，开启应急吸附装置",
+      "level3": "切断上游生产废水，启动应急池蓄水",
+      "contactSequence": [
+        { "name": "王强", "phone": "13800000003", "delay": 0 },
+        { "name": "赵敏", "phone": "13800000004", "delay": 300 },
+        { "name": "应急小组", "phone": "13900000000", "delay": 600 }
+      ]
+    }
+  },
+  "A3": {
+    "outletName": "三号排污口",
+    "manager": {
+      "name": "刘洋",
+      "phone": "13800000005",
+      "email": "liuyang@chemical-park.com",
+      "wechat": "ly_chemical"
+    },
+    "backupManager": {
+      "name": "陈静",
+      "phone": "13800000006",
+      "email": "chenjing@chemical-park.com"
+    },
+    "emergencyPlan": {
+      "level1": "立即排查中和池pH调节系统",
+      "level2": "启动备用加药泵，加大酸碱中和剂投加量",
+      "level3": "切换至应急污水处理管线",
+      "contactSequence": [
+        { "name": "刘洋", "phone": "13800000005", "delay": 0 },
+        { "name": "陈静", "phone": "13800000006", "delay": 300 },
+        { "name": "应急小组", "phone": "13900000000", "delay": 600 }
+      ]
+    }
+  },
+  "B1": {
+    "outletName": "四号排污口",
+    "manager": {
+      "name": "周明",
+      "phone": "13800000007",
+      "email": "zhouming@chemical-park.com",
+      "wechat": "zm_chemical"
+    },
+    "backupManager": {
+      "name": "吴艳",
+      "phone": "13800000008",
+      "email": "wuyan@chemical-park.com"
+    },
+    "emergencyPlan": {
+      "level1": "检查重金属捕捉剂投加系统",
+      "level2": "启动絮凝沉淀应急装置",
+      "level3": "通知生产车间减量排放",
+      "contactSequence": [
+        { "name": "周明", "phone": "13800000007", "delay": 0 },
+        { "name": "吴艳", "phone": "13800000008", "delay": 300 },
+        { "name": "应急小组", "phone": "13900000000", "delay": 600 }
+      ]
+    }
+  },
+  "B2": {
+    "outletName": "五号排污口",
+    "manager": {
+      "name": "孙磊",
+      "phone": "13800000009",
+      "email": "sunlei@chemical-park.com",
+      "wechat": "sl_chemical"
+    },
+    "backupManager": {
+      "name": "马丽",
+      "phone": "13800000010",
+      "email": "mali@chemical-park.com"
+    },
+    "emergencyPlan": {
+      "level1": "立即启动反渗透应急处理设备",
+      "level2": "通知园区污水处理厂增加处理能力",
+      "level3": "启动园区级应急响应机制",
+      "contactSequence": [
+        { "name": "孙磊", "phone": "13800000009", "delay": 0 },
+        { "name": "马丽", "phone": "13800000010", "delay": 300 },
+        { "name": "应急小组", "phone": "13900000000", "delay": 600 }
+      ]
+    }
+  },
+  "C1": {
+    "outletName": "六号排污口",
+    "manager": {
+      "name": "胡峰",
+      "phone": "13800000011",
+      "email": "hufeng@chemical-park.com",
+      "wechat": "hf_chemical"
+    },
+    "backupManager": {
+      "name": "林霞",
+      "phone": "13800000012",
+      "email": "linxia@chemical-park.com"
+    },
+    "emergencyPlan": {
+      "level1": "检查膜处理系统运行参数",
+      "level2": "切换至活性炭深度处理工艺",
+      "level3": "启动园区应急监测车现场采样",
+      "contactSequence": [
+        { "name": "胡峰", "phone": "13800000011", "delay": 0 },
+        { "name": "林霞", "phone": "13800000012", "delay": 300 },
+        { "name": "应急小组", "phone": "13900000000", "delay": 600 }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "criticalThreshold": {
+    "heavyMetal": 1.0,
+    "ph": 10.0,
+    "continuousRisingMinutes": 15,
+    "minSlope": 0.0005
+  },
+  "notificationChannels": {
+    "sms": {
+      "enabled": true,
+      "provider": "mock",
+      "apiEndpoint": "http://sms-gateway.internal/send",
+      "apiKey": "MOCK_SMS_API_KEY"
+    },
+    "email": {
+      "enabled": true,
+      "provider": "mock",
+      "smtpServer": "smtp.internal",
+      "sender": "alert@chemical-park.com"
+    },
+    "wechat": {
+      "enabled": true,
+      "provider": "mock",
+      "webhookUrl": "https://qyapi.weixin.qq.com/cgi-bin/webhook/send"
+    }
+  },
+  "escalationRules": {
+    "level1": {
+      "delayMinutes": 0,
+      "channels": ["wechat"],
+      "recipients": ["manager"]
+    },
+    "level2": {
+      "delayMinutes": 5,
+      "channels": ["wechat", "sms"],
+      "recipients": ["manager", "backupManager"]
+    },
+    "level3": {
+      "delayMinutes": 15,
+      "channels": ["wechat", "sms", "email"],
+      "recipients": ["manager", "backupManager", "emergencyTeam"]
+    }
+  },
+  "emergencyTeam": {
+    "name": "园区应急小组",
+    "phone": "13900000000",
+    "email": "emergency@chemical-park.com"
+  }
+}

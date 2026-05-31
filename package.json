@@ -1,0 +1,14 @@
+{
+  "name": "water-quality-monitor-gateway",
+  "version": "1.0.0",
+  "description": "Node.js gateway for water quality sensor data",
+  "main": "gateway.js",
+  "scripts": {
+    "start": "node gateway.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "cors": "^2.8.5"
+  }
+}
